@@ -251,8 +251,6 @@ This project is for Skutopia Academy team members. To contribute:
 
 MIT License - See LICENSE file for details.
 
-Based on Manim Community Edition, with gratitude to the Manim Community.
-
 ---
 
 ## About Skutopia Academy
