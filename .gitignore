@@ -1,0 +1,121 @@
+# Skutopia Project .gitignore
+
+# Rendered output (can regenerate)
+animations/output/
+*.mp4
+*.mov
+*.avi
+*.gif
+*.png
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+skutopia_env/
+test_env/
+
+# LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+animations/output/Tex/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.vs/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+*~
+*.cache
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Admin files (don't share with interns)
+ADMIN_NOTES.md
+rebrand_to_skutopia.py
+rebrand_to_skutopia.ps1
+migrate_project.py
+SETUP_COMPLETE.md
+PROJECT_STRUCTURE.md
+START.md
+INTERN_WORKSPACE.md
+skutopia_example_config.cfg
+GITHUB_READY.md
+PUSH_TO_GITHUB.md
+README_GITHUB.md
+scripts/commit_and_push.ps1
+scripts/prepare_for_github.ps1
+scripts/quick_commit.ps1
+scripts/final_push.ps1
+scripts/hide_technical_folders.ps1
+scripts/show_technical_folders.ps1
+README.md.local.bak
+
+# Keep these important files
+!animations/examples/
+!animations/projects/template.py
+!scripts/render.ps1
+!scripts/setup.ps1
+!FOR_INTERNS.md
+!GETTING_STARTED.md
+!INSTALLATION.md
+!README.md
